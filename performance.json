@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-11-28",
+  "aggiornato": "2026-11-29",
   "video": {
     "4Fu-UaJTvbg": {
       "views": 3184,
@@ -409,14 +409,6 @@
       "comments": 0,
       "subscribersGained": 1
     },
-    "eH20Twld-vA": {
-      "views": 1007,
-      "averageViewPercentage": 111.7,
-      "averageViewDuration": 30,
-      "likes": 11,
-      "comments": 0,
-      "subscribersGained": 1
-    },
     "r6pOdyeDkwk": {
       "views": 1007,
       "averageViewPercentage": 43.8,
@@ -424,6 +416,14 @@
       "likes": 6,
       "comments": 0,
       "subscribersGained": 0
+    },
+    "eH20Twld-vA": {
+      "views": 1005,
+      "averageViewPercentage": 111.7,
+      "averageViewDuration": 30,
+      "likes": 11,
+      "comments": 0,
+      "subscribersGained": 1
     },
     "PhBuh_m8oO4": {
       "views": 1003,
@@ -971,7 +971,7 @@
   "sorgenti": [
     {
       "sorgente": "SHORTS",
-      "views": 84996
+      "views": 85000
     },
     {
       "sorgente": "YT_SEARCH",
@@ -979,11 +979,11 @@
     },
     {
       "sorgente": "YT_OTHER_PAGE",
-      "views": 248
+      "views": 249
     },
     {
       "sorgente": "YT_CHANNEL",
-      "views": 167
+      "views": 166
     },
     {
       "sorgente": "EXT_URL",
