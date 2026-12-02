@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-01",
+  "aggiornato": "2026-12-02",
   "video": {
     "4Fu-UaJTvbg": {
       "views": 3185,
@@ -449,19 +449,19 @@
       "comments": 0,
       "subscribersGained": 0
     },
-    "JseOTvzZAf0": {
-      "views": 994,
-      "averageViewPercentage": 47.08,
-      "averageViewDuration": 11,
-      "likes": 8,
-      "comments": 0,
-      "subscribersGained": 2
-    },
     "iafn5y5IxKw": {
       "views": 994,
       "averageViewPercentage": 55.95,
       "averageViewDuration": 11,
       "likes": 6,
+      "comments": 0,
+      "subscribersGained": 2
+    },
+    "JseOTvzZAf0": {
+      "views": 993,
+      "averageViewPercentage": 47.08,
+      "averageViewDuration": 11,
+      "likes": 8,
       "comments": 0,
       "subscribersGained": 2
     },
@@ -513,14 +513,6 @@
       "comments": 1,
       "subscribersGained": 1
     },
-    "VtzDnPDB1zU": {
-      "views": 980,
-      "averageViewPercentage": 35.28,
-      "averageViewDuration": 10,
-      "likes": 3,
-      "comments": 0,
-      "subscribersGained": 0
-    },
     "1KROQAC7tTY": {
       "views": 979,
       "averageViewPercentage": 55.57,
@@ -537,8 +529,16 @@
       "comments": 0,
       "subscribersGained": 1
     },
+    "VtzDnPDB1zU": {
+      "views": 979,
+      "averageViewPercentage": 35.28,
+      "averageViewDuration": 10,
+      "likes": 3,
+      "comments": 0,
+      "subscribersGained": 0
+    },
     "QxfesKxbUZc": {
-      "views": 976,
+      "views": 973,
       "averageViewPercentage": 46.13,
       "averageViewDuration": 13,
       "likes": 8,
@@ -925,7 +925,7 @@
   "ricerche": [
     {
       "termine": "gp messico 2026",
-      "views": 233
+      "views": 234
     },
     {
       "termine": "gp brasile 2026",
@@ -968,6 +968,10 @@
       "views": 20
     },
     {
+      "termine": "f1 qualifiche oggi",
+      "views": 20
+    },
+    {
       "termine": "sanremo 2027",
       "views": 20
     },
@@ -985,10 +989,6 @@
     },
     {
       "termine": "amici",
-      "views": 17
-    },
-    {
-      "termine": "f1 qualifiche oggi",
       "views": 17
     },
     {
@@ -1027,11 +1027,11 @@
   "sorgenti": [
     {
       "sorgente": "SHORTS",
-      "views": 91355
+      "views": 91348
     },
     {
       "sorgente": "YT_SEARCH",
-      "views": 6344
+      "views": 6346
     },
     {
       "sorgente": "YT_OTHER_PAGE",
