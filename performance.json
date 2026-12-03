@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-02",
+  "aggiornato": "2026-12-03",
   "video": {
     "4Fu-UaJTvbg": {
       "views": 3185,
@@ -465,19 +465,19 @@
       "comments": 0,
       "subscribersGained": 0
     },
-    "JseOTvzZAf0": {
-      "views": 994,
-      "averageViewPercentage": 47.08,
-      "averageViewDuration": 11,
-      "likes": 8,
-      "comments": 0,
-      "subscribersGained": 2
-    },
     "iafn5y5IxKw": {
       "views": 994,
       "averageViewPercentage": 55.95,
       "averageViewDuration": 11,
       "likes": 6,
+      "comments": 0,
+      "subscribersGained": 2
+    },
+    "JseOTvzZAf0": {
+      "views": 992,
+      "averageViewPercentage": 47.08,
+      "averageViewDuration": 11,
+      "likes": 8,
       "comments": 0,
       "subscribersGained": 2
     },
@@ -553,14 +553,6 @@
       "comments": 0,
       "subscribersGained": 0
     },
-    "LhjqAhR2wNI": {
-      "views": 976,
-      "averageViewPercentage": 43.55,
-      "averageViewDuration": 10,
-      "likes": 2,
-      "comments": 0,
-      "subscribersGained": 0
-    },
     "QxfesKxbUZc": {
       "views": 975,
       "averageViewPercentage": 46.35,
@@ -576,6 +568,14 @@
       "likes": 3,
       "comments": 0,
       "subscribersGained": 1
+    },
+    "LhjqAhR2wNI": {
+      "views": 973,
+      "averageViewPercentage": 43.55,
+      "averageViewDuration": 10,
+      "likes": 2,
+      "comments": 0,
+      "subscribersGained": 0
     },
     "P3yOUIGm0UU": {
       "views": 970,
@@ -1043,7 +1043,7 @@
   "sorgenti": [
     {
       "sorgente": "SHORTS",
-      "views": 94150
+      "views": 94157
     },
     {
       "sorgente": "YT_SEARCH",
@@ -1051,11 +1051,11 @@
     },
     {
       "sorgente": "YT_OTHER_PAGE",
-      "views": 280
+      "views": 281
     },
     {
       "sorgente": "YT_CHANNEL",
-      "views": 183
+      "views": 182
     },
     {
       "sorgente": "EXT_URL",
