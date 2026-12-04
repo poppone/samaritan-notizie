@@ -929,6 +929,10 @@ def recupera_trend_gaming_online(max_notizie=8, tema=None, gioco_da_evitare=""):
     trovate = {}
     scartate_per_tema = 0
     scartate_stesso_tema = 0
+    # Conti per capire, quando non resta niente, dove si sono perse le
+    # notizie: il 2 e il 4 dicembre 2026 due run sono finite senza video e
+    # senza una riga che dicesse perche'.
+    lette = scartate_gia_usate = scartate_parole = 0
     tema = (tema or "").strip()
     ricerche = ((tema,) if tema else ()) + tuple(_lingua()["ricerche"])
     for ricerca in ricerche:
@@ -938,6 +942,7 @@ def recupera_trend_gaming_online(max_notizie=8, tema=None, gioco_da_evitare=""):
             print(f"[Warning Search] Ricerca '{ricerca}' non riuscita ({e}).")
             continue
 
+        lette += len(voci_rss)
         for titolo, fonte, link in voci_rss:
             impronta = _impronta_notizia(titolo)
             if not impronta:
@@ -948,6 +953,7 @@ def recupera_trend_gaming_online(max_notizie=8, tema=None, gioco_da_evitare=""):
 
             # Questa notizia e' gia' diventata un video: saltala.
             if impronta in notizie_passate:
+                scartate_gia_usate += 1
                 continue
 
             # Stesso tema di un video degli ultimi giorni, raccontato da
@@ -973,6 +979,7 @@ def recupera_trend_gaming_online(max_notizie=8, tema=None, gioco_da_evitare=""):
             parole = [w.lower() for w in titolo.split() if len(w) > 4]
             gia_usate = [w for w in parole if w in titoli_passati]
             if parole and len(gia_usate) / len(parole) >= 0.3:
+                scartate_parole += 1
                 continue
 
             trovate[impronta] = {
@@ -980,6 +987,10 @@ def recupera_trend_gaming_online(max_notizie=8, tema=None, gioco_da_evitare=""):
                 "apparizioni": 1,
                 "sul_tema": bool(tema) and ricerca == tema,
             }
+
+    print(f"[Samaritan Search] Lette {lette} voci da {len(ricerche)} ricerche: "
+          f"{len(trovate)} notizie diverse, {scartate_gia_usate} gia' diventate "
+          f"video, {scartate_parole} troppo simili ai titoli recenti.")
 
     for voce in trovate.values():
         voce["punteggio"] = _punteggio_notizia(
