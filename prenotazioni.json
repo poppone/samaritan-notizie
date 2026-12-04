@@ -1,18 +1,18 @@
 [
   {
-    "timestamp": 1796349987,
+    "timestamp": 1796420557,
     "data": "2026-12-04",
-    "titolo": "Hamilton torna alla carica: piano post Monza",
+    "titolo": "Ford Model T: la rivoluzione per le famiglie",
     "lingua": "it",
-    "slot": "12:00",
-    "uscita": 1796382000,
+    "slot": "14:00",
+    "uscita": 1796389200,
     "formato": "short",
-    "estratto_script": "Hamilton ha presentato un piano dopo Monza per gestire il duello con Leclerc. La decisione",
+    "estratto_script": "La Ford Model T ha portato l'auto alle famiglie. Prodotta dal 1908 al 1927, sono stati rea",
     "stile": "VIRAL_HOOK_NEWS",
-    "gioco": "Hamilton",
-    "query_video": "Formula 1 race",
-    "fonte": "F1 | Hamilton torna alla carica: \"Ho presentato un piano dopo Monza per gestire il duello con Leclerc\" (Motorsport.com)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOM3pfS3VVU0I0SGxtR0FiRGVoeXlIYXg3VXhFcS01YjVqYXUwWllNVGtkZ2xZMUlFdDZ1WG5BTUdaWWQ0S1hRZnBaRVRLX3VtdDFFb3IyUkJ5Sm9GMnZqNmh5Y3F5UlVpTWpzLWYtUVdCTHF3R19jWGdadXFKRFFOV2tvc0NrQmVlSTNXNWYtaG9MX19YSk5rbFJPaVBxMXpzY0FLaEtCbHYzSHgxTmE2T3ZPN1VMUGdnTjBLalVKUkdQS3R4U2VXakhjbVZXZWw4SjAzRHE1OWk?oc=5",
+    "gioco": "Ford Model T",
+    "query_video": "vintage car assembly line",
+    "fonte": "La Ford Model T ha portato l'auto alle famiglie (Wikipedia)",
+    "fonte_url": "https://it.wikipedia.org/wiki/Ford_Model_T",
     "video_id": null
   }
 ]
