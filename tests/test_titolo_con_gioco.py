@@ -26,3 +26,8 @@ def test_nome_troppo_lungo_non_si_aggiunge():
 
 def test_senza_gioco_non_cambia_niente():
     assert brain.titolo_con_gioco("Titolo qualsiasi", "") == "Titolo qualsiasi"
+
+
+def test_non_aggiunge_un_secondo_prefisso():
+    titolo = "Abu Dhabi: qualifiche sabato 5 dicembre alle 15:00"
+    assert brain.titolo_con_gioco(titolo, "Formula 1") == titolo
