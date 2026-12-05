@@ -1421,6 +1421,17 @@ def titolo_con_gioco(titolo, gioco):
     """
     if not titolo or not gioco or _gioco_nel_titolo(titolo, gioco):
         return titolo
+    # Il titolo ha gia' un prefisso suo ("Abu Dhabi: qualifiche..."): un
+    # secondo darebbe "Formula 1: Abu Dhabi: qualifiche...", come il 4
+    # dicembre 2026.
+    # Vale solo per un nome proprio breve (1-3 parole maiuscole), non per una
+    # frase come "Marquez si ritira: ...".
+    testa, due_punti, _ = titolo.partition(":")
+    parole_testa = testa.split()
+    if (due_punti and len(testa) <= MAX_CARATTERI_PREFISSO_GIOCO
+            and 1 <= len(parole_testa) <= 3
+            and all(p[:1].isupper() or p[:1].isdigit() for p in parole_testa)):
+        return titolo
     nome = gioco.strip()
     if len(nome) > MAX_CARATTERI_PREFISSO_GIOCO:
         return titolo
