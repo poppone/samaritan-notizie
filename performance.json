@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-06",
+  "aggiornato": "2026-12-07",
   "video": {
     "4Fu-UaJTvbg": {
       "views": 3185,
@@ -467,7 +467,7 @@
     },
     "Vd35KWRa8LQ": {
       "views": 1002,
-      "averageViewPercentage": 37.89,
+      "averageViewPercentage": 37.95,
       "averageViewDuration": 10,
       "likes": 5,
       "comments": 0,
@@ -547,7 +547,7 @@
     },
     "9ELfkdIQ2AY": {
       "views": 986,
-      "averageViewPercentage": 38.16,
+      "averageViewPercentage": 38.12,
       "averageViewDuration": 11,
       "likes": 5,
       "comments": 0,
@@ -1099,7 +1099,7 @@
   "sorgenti": [
     {
       "sorgente": "SHORTS",
-      "views": 99637
+      "views": 99631
     },
     {
       "sorgente": "YT_SEARCH",
@@ -1107,11 +1107,11 @@
     },
     {
       "sorgente": "YT_OTHER_PAGE",
-      "views": 301
+      "views": 300
     },
     {
       "sorgente": "YT_CHANNEL",
-      "views": 185
+      "views": 186
     },
     {
       "sorgente": "EXT_URL",
