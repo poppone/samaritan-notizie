@@ -211,7 +211,7 @@
     },
     "etRXQEhTP-s": {
       "views": 1077,
-      "averageViewPercentage": 53.239999999999995,
+      "averageViewPercentage": 52.87,
       "averageViewDuration": 13,
       "likes": 3,
       "comments": 0,
@@ -1123,19 +1123,19 @@
   "sorgenti": [
     {
       "sorgente": "SHORTS",
-      "views": 101503
+      "views": 101494
     },
     {
       "sorgente": "YT_SEARCH",
-      "views": 6602
+      "views": 6599
     },
     {
       "sorgente": "YT_OTHER_PAGE",
-      "views": 313
+      "views": 312
     },
     {
       "sorgente": "YT_CHANNEL",
-      "views": 185
+      "views": 187
     },
     {
       "sorgente": "EXT_URL",
