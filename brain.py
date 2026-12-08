@@ -426,7 +426,11 @@ MAX_PAROLE_CERCATE = 2
 # a guardare tutto: quello non puo' sbagliare bersaglio.
 MEMORIA_PAROLE_TITOLI = 10
 
-MIN_PAROLE_SCRIPT = 45
+# Dati del 08/12/2026 (performance.json, 127 Short): sotto i 25 secondi 1002
+# visualizzazioni mediane e 55% guardato, 25-30 s 1001 e 48%, oltre peggio.
+# Davide: "le strategie per diventare virali cercatele da soli": Short piu'
+# corti, hook nei primi 2 secondi, niente intro.
+MIN_PAROLE_SCRIPT = 38
 # Minimo per la curiosita' di riserva: il fatto e' verificato e breve, e il
 # 19/11/2026 la seconda riserva e' saltata con script di 29 e 43 parole
 # scartati perche' corti, e quelli piu' lunghi scartati perche' allungavano
@@ -443,7 +447,7 @@ CURIOSITA_PER_RISERVA = 3
 # i tentativi bruciati. Il modello piccolo scrive spesso script troppo corti,
 # quindi il tentativo in piu' conviene darlo a entrambi.
 TENTATIVI_PER_MODELLO = 3
-MAX_PAROLE_SCRIPT = 95
+MAX_PAROLE_SCRIPT = 75
 
 # Con cosa puo' finire uno script per essere considerato finito. Il tetto
 # di token copre anche il ragionamento del modello, quindi ogni tanto la
@@ -2328,7 +2332,7 @@ def _costruisci_system_prompt(formato, notizie, ultimi_titoli, hook_vincenti,
     return (
         f"Sei il Lead Social Media Manager di '{config.NOME_CANALE}', canale YouTube "
         f"{p.descrizione_canale}. Scrivi uno script per uno Short ad ALTISSIMA RETENTION "
-        "(24-30 secondi, quindi 55-85 parole).\n\n"
+        "(18-25 secondi, quindi 40-65 parole).\n\n"
         f"LINGUA DELL'OUTPUT: {_lingua()['nome']}. Titolo, script e "
         f"descrizione vanno scritti INTERAMENTE in {_lingua()['nome']}. "
         "Le regole qui sotto sono scritte in italiano perche' parlano a te, "
@@ -2345,7 +2349,8 @@ def _costruisci_system_prompt(formato, notizie, ultimi_titoli, hook_vincenti,
         f"{blocco_hook}\n"
         f"{blocco_tg}"
         "REGOLE TASSATIVE:\n"
-        "1. PRIMA FRASE = HOOK. Deve bloccare lo scroll in 3 secondi. "
+        "1. PRIMA FRASE = HOOK, massimo 8 parole: si deve capire nei primi 2 "
+        "secondi. Il fatto piu' forte va li', subito, senza introduzione. "
         "VIETATO iniziare con saluti ('Ciao', 'Raga', 'Benvenuti', 'Oggi vi parlo'). "
         "Attacca con un meccanismo forte, scegliendone uno diverso ogni volta: "
         "una contraddizione, un numero che stona, un'accusa diretta allo "
