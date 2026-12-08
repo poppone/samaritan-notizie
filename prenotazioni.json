@@ -1,18 +1,18 @@
 [
   {
-    "timestamp": 1796637490,
+    "timestamp": 1796699681,
     "data": "2026-12-07",
-    "titolo": "Verstappen vince gara che la Red Bull stava perdendo",
+    "titolo": "Audi: il nome che significa ascolta",
     "lingua": "it",
-    "slot": "12:00",
-    "uscita": 1796641200,
+    "slot": "14:00",
+    "uscita": 1796648400,
     "formato": "short",
-    "estratto_script": "Verstappen ha chiuso in bellezza la gara di Abu Dhabi. La Red Bull ha conquistato il terzo",
+    "estratto_script": "Audi significa \"ascolta\" in latino. Il fondatore August Horch, uscito dalla sua vecchia az",
     "stile": "VIRAL_HOOK_NEWS",
-    "gioco": "",
-    "query_video": "formula one race finish",
-    "fonte": "F1 | Ecco come Verstappen ha vinto una gara che la Red Bull stava perdendo (Motorsport.com)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ1ZveTV5alRCYXViZDZkUV9xd0JMT3lVSTNBRXRnRHZ6b0RheWdCSno0V2FBQTc4QU1kWVdTejhLZ1hPejY5dnMySGhrRnk3aS1tTXUwZWMtd1Jkc3owYmd2R3BDYWV2MUJKRjhyQmM3Y1ZlU3hXS1pZd2Z4X0R3WUQzVldwcVk5Wjh6cU1yRlhNRlpsaURRZl9hTHJtcFNPN1dpTmF1UVlRSThBT3k0RnA2a01YQkE?oc=5",
+    "gioco": "Audi",
+    "query_video": "latin word meaning listen",
+    "fonte": "Audi vuol dire 'ascolta' in latino (Wikipedia)",
+    "fonte_url": "https://it.wikipedia.org/wiki/Audi",
     "video_id": null
   }
 ]
