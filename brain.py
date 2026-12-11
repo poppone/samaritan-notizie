@@ -26,6 +26,7 @@ import requests
 from groq import Groq
 
 import config
+import link_pertinenti
 import prenotazione
 import profilo
 from unisci_memoria import unisci_cronologie
@@ -1955,6 +1956,12 @@ def costruisci_descrizione(dati, materiale=None, capitoli=""):
         f"youtube.com/{config.HANDLE_CANALE}"
     )
     link = config.link_descrizione(config.LINGUA)
+    # Prima il link sullo stesso argomento del video, poi quelli fissi.
+    mirato = link_pertinenti.riga_pertinente(
+        dati, config.LINGUA, profilo.attivo().argomento,
+        _pulisci_nome_gioco(dati.get("gioco", "")))
+    if mirato:
+        link = [mirato] + list(link)
     if link:
         parti.append("\n" + "\n".join(link))
     parti.append("\n" + " ".join(costruisci_hashtag(dati)))
