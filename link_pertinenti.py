@@ -53,7 +53,7 @@ ARGOMENTI_MOTORI = [
 # Argomenti per cui Davide ha un'affiliazione diretta che paga di piu'
 # di Amazon: etichetta di ARGOMENTI_MOTORI -> (nome negozio, link).
 LINK_DIRETTI = {
-    "Dashcam per l'auto": ("GKU", "https://xtutradinglimited.pxf.io/MKrErY"),
+    "Dashcam per l'auto": ("GKU", "https://xtutradinglimited.pxf.io/QYkEoa"),
 }
 
 

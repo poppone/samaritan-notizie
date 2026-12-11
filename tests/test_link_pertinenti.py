@@ -6,7 +6,7 @@ def test_motori_dashcam():
     riga = lp.riga_pertinente({"titolo": "La dashcam ti salva dalla multa"},
                               "it", "di motori")
     assert riga == ("Dashcam per l'auto su GKU (link affiliato): "
-                    "https://xtutradinglimited.pxf.io/MKrErY")
+                    "https://xtutradinglimited.pxf.io/QYkEoa")
 
 
 def test_motori_vince_il_piu_specifico():
