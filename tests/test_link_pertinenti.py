@@ -5,8 +5,8 @@ import link_pertinenti as lp
 def test_motori_dashcam():
     riga = lp.riga_pertinente({"titolo": "La dashcam ti salva dalla multa"},
                               "it", "di motori")
-    assert riga.startswith("Dashcam per l'auto su Amazon (link affiliato): ")
-    assert "k=dashcam+auto" in riga and "tag=davidedurazzi-21" in riga
+    assert riga == ("Dashcam per l'auto su GKU (link affiliato): "
+                    "https://xtutradinglimited.pxf.io/QYkEoa")
 
 
 def test_motori_vince_il_piu_specifico():
