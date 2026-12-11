@@ -50,6 +50,13 @@ ARGOMENTI_MOTORI = [
 ]
 
 
+# Argomenti per cui Davide ha un'affiliazione diretta che paga di piu'
+# di Amazon: etichetta di ARGOMENTI_MOTORI -> (nome negozio, link).
+LINK_DIRETTI = {
+    "Dashcam per l'auto": ("GKU", "https://xtutradinglimited.pxf.io/MKrErY"),
+}
+
+
 def _amazon(cerca):
     return f"https://www.amazon.it/s?k={quote_plus(cerca)}&tag={TAG_AMAZON}"
 
@@ -66,6 +73,9 @@ def riga_motori(dati):
         return ""
     for schema, etichetta, cerca in ARGOMENTI_MOTORI:
         if re.search(schema, testo):
+            if etichetta in LINK_DIRETTI:
+                dove, url = LINK_DIRETTI[etichetta]
+                return f"{etichetta} su {dove} (link affiliato): {url}"
             return f"{etichetta} su Amazon (link affiliato): {_amazon(cerca)}"
     return ""
 
