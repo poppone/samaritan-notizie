@@ -95,6 +95,8 @@ LINK_GAMING = {
     "it": [
         "Giochi scontati su Instant Gaming (link affiliato): "
         "https://www.instant-gaming.com/it/?igr=poppone",
+        "Offerte auto e gaming ogni giorno, gratis su Telegram: "
+        "https://t.me/offerteautogaming",
     ],
     "en": [
         "Cheaper game keys on Instant Gaming (affiliate link): "
@@ -105,6 +107,8 @@ LINK_MOTORI = {
     "it": [
         "Accessori per l'auto su Amazon (link affiliato): "
         "https://www.amazon.it/s?k=accessori+auto&tag=davidedurazzi-21",
+        "Offerte auto e gaming ogni giorno, gratis su Telegram: "
+        "https://t.me/offerteautogaming",
     ],
 }
 
