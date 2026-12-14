@@ -1,34 +1,18 @@
 [
   {
-    "timestamp": 1797137790,
-    "data": "2026-12-13",
-    "titolo": "McLaren ha venduto una F1",
+    "timestamp": 1797263457,
+    "data": "2026-12-14",
+    "titolo": "MotoGP 850: in diretta alle 18",
     "lingua": "it",
     "slot": "12:00",
-    "uscita": 1797159600,
+    "uscita": 1797246000,
     "formato": "short",
-    "estratto_script": "McLaren ha venduto una F1 che ancora non esiste a un prezzo record. La notizia è riportata",
-    "stile": "MYTH_BUSTING_VIRAL",
-    "gioco": "McLaren",
-    "query_video": "f1 car",
-    "fonte": "McLaren ha venduto una F1 che (ancora) non esiste a un prezzo record (Autosprint)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMVN1ekROZHozQmxhZUoyRXdOMDI0c1Jxdnp5U2dRU3hoVU1saGEySWhNUEh5SWxobjdBMXA2ZlVaVS1wSVo1LWdqN2RiRnNMYmRSWHYtZFk5NDhnNjBrTklKUTRDbzFfRlBQWWU2bllGYlJTQnJKRnRfV0NxOVNWamJxc3d3S3JEdXpLUDVhUUZwdFhqWlQxdWNCS0N1TkJOS28xUThuOGRHX1RBWWY3V3lHS1RmZktJWGhxNFdwMFZtblXSAcgBQVVfeXFMT0ZHbEtZMk1zTkZlMHNKR1c0M3dDZEs2WTVZOEJrWXJWNklndmQzYnhMcDVvMWRaa1ZKM3Vpd09DX0pnNmJ0UW9IdlBQeUI5allWdFJ2TnpmUkVUR0h0a3ZwRDhqSFpuZ25uaTI3MkVvc1pfbDZzZ3dhdm9xVjFyNEQxMGVoU01VVmZJeVdzaVZZRnRaWDZyOUJBX2laN3R3Y1AxOGdxclg3Uk02OVpYazJRSWpvSm54Ump3ZXBPSGpDdFVMR0VhVmk?oc=5",
-    "video_id": null
-  },
-  {
-    "timestamp": 1797137835,
-    "data": "2026-12-13",
-    "titolo": "F1: McLaren non può impugnare la penalità di Norris",
-    "lingua": "it",
-    "slot": "18:00",
-    "uscita": 1797181200,
-    "formato": "short",
-    "estratto_script": "La penalità di Norris al GP Abu Dhabi è confermata, nonostante il ricorso. I commissari ha",
+    "estratto_script": "Le nuove MotoGP 850 sono in diretta oggi alle 18. Lo riporta Moto.it. Per gli appassionati",
     "stile": "VIRAL_HOOK_NEWS",
-    "gioco": "McLaren",
-    "query_video": "f1 race track",
-    "fonte": "F1, respinto il ricorso McLaren: confermati i risultati del GP Abu Dhabi (LiveGP.it)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUk9GMlI3VmpkdTBibUozaXp3ZXZQN2NfUGZVTFVhTExuQ0JRWFV6Q0VuMDVWNHRBUHNXMVRTYnpaN2h3N1JnbmdXU1lKYV9GejIzUk5rTWY0OXl1Z2hxV3d0QTAzOXM0Y0RELWpraW1ZV25EOFI0OGJtajhNVUlwR1dvUkJZWnVJWFZRaFZtWUdDVDZNSmUtQk9rRQ?oc=5",
+    "gioco": "MotoGP 850",
+    "query_video": "live streaming studio",
+    "fonte": "Chiedilo all'Ing: le nuove MotoGP 850 a mente fredda! IN DIRETTA OGGI ALLE 18 [VIDEO] (Moto.it)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTDU3OWh0Y01hcUNEVXlTU0hSYmFaVGlwLUg3aUFxZm83dkhocjA0M2dhR0FFd0E0UGJ5SnhQaXVWX0NBTWtqc1VQWER6NThwYk43N0ZQZFVGQWktdkw5N3JaSzRiZkpldG4wckpwX3liSUc4VURLb2RUTnZVdFEyVThyY0JDZFFvLVFLWGlZbi0yeElRb19aYlNRdW9HVVhvM0pUdXQ4REpHWGs?oc=5",
     "video_id": null
   }
 ]
