@@ -1,34 +1,18 @@
 [
   {
-    "timestamp": 1797263457,
-    "data": "2026-12-14",
-    "titolo": "MotoGP 850: in diretta alle 18",
+    "timestamp": 1797332531,
+    "data": "2026-12-15",
+    "titolo": "MotoGP | Lorenzo risponde a Rossi",
     "lingua": "it",
     "slot": "12:00",
-    "uscita": 1797246000,
+    "uscita": 1797332400,
     "formato": "short",
-    "estratto_script": "Le nuove MotoGP 850 sono in diretta oggi alle 18. Lo riporta Moto.it. Per gli appassionati",
+    "estratto_script": "Lorenzo ha dichiarato che nel 2015 era meglio di Rossi e meritava il titolo. Lo riporta Mo",
     "stile": "VIRAL_HOOK_NEWS",
-    "gioco": "MotoGP 850",
-    "query_video": "live streaming studio",
-    "fonte": "Chiedilo all'Ing: le nuove MotoGP 850 a mente fredda! IN DIRETTA OGGI ALLE 18 [VIDEO] (Moto.it)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTDU3OWh0Y01hcUNEVXlTU0hSYmFaVGlwLUg3aUFxZm83dkhocjA0M2dhR0FFd0E0UGJ5SnhQaXVWX0NBTWtqc1VQWER6NThwYk43N0ZQZFVGQWktdkw5N3JaSzRiZkpldG4wckpwX3liSUc4VURLb2RUTnZVdFEyVThyY0JDZFFvLVFLWGlZbi0yeElRb19aYlNRdW9HVVhvM0pUdXQ4REpHWGs?oc=5",
-    "video_id": null
-  },
-  {
-    "timestamp": 1797276540,
-    "data": "2026-12-14",
-    "titolo": "Ferrari: Vasseur lascia immediatamente, Vigna assume interim",
-    "lingua": "it",
-    "slot": "18:00",
-    "uscita": 1797267600,
-    "formato": "short",
-    "estratto_script": "Ferrari ha annunciato la dimissione immediata di Vasseur. La Scuderia si affida a Vigna co",
-    "stile": "MYTH_BUSTING_VIRAL",
-    "gioco": "Ferrari",
-    "query_video": "Ferrari team car",
-    "fonte": "F1, Ferrari: Vasseur lascia con effetto immediato, Vigna assume l'interim (RaiNews)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZk1LRWZUVE1vaUpBdTB4MGEwZnZVdEpDQTJScHZhQWstT2VENVctSDRNZHBFUVN0S0JiT05hQnFvX1VONl82eFZPUHlkRzRGNThSYnJIZXlUNmJESDViTFJhNHlWMnZCWnhsczZnNEVTREdfVTFyaXlsZXdRcnpBV0tXejBwNnhxM2VnbTFSTEFidUl1clJsbWdLa2k3b3VTNFk3TjVfNW53dTNaVDhSbjYwVlpHci11SEllQnlNcUpJdUpJbFhQb3NOWVN6WU95N3E5VWNSS0lSdkVUenB2Sk1Qa0t2cEREaHhDbGlEQWlKQdIB9wFBVV95cUxOb0pWYVBjM25RX3NPUWNNN20yVEpuUjYzaHd4RnNpSlNlN2xMb2RoVHM1WkRIQXExdGJ5WGtfaWxIMFpXOXlNSklmT3NvN1VWaWtfVDB3NWpnYl9MSnV4OHZ3MDNTZHRNVFZ6TG9NRV9ScG1wb2VxZHpRX1lPNTJ3V2Y2RE5zS2JhSDlicFdSdjhUeFhhdm9BLTFTNXpXWThiY3E1YTVfaVcwQ1JybVhJLXZ6QXdZTG5ieWZTaG92QWVNR0FfYlVxajFuTEl0Nk1qaXFaemsyNm9wQ3BVYkZ6ZUxlTzhkc0xhMnktOUtUZngwQ1locTBF?oc=5",
+    "gioco": "MotoGP",
+    "query_video": "motorcycle race",
+    "fonte": "MotoGP | Lorenzo risponde a Rossi: \"Nel 2015 sono stato migliore di lui e ho meritato di vincere il titolo\" (Motorsport.com)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYmlyVlp1ejRPSzhQY0ZiMWsxVDFMR3MtMGc2TDhGSVhyRlVnNDlHMDJLbjZMbEFGcHd3UERoelpOaHNOQnB5SzlGc1hsLWhWNTZzdE54SW1SRFVpbkpGMGxhSUdiVHZnNWo3LV90R0F4cmdfYl9VQk93QUtYVU54Qmx4M1U3c0hIcVR4NFBnMnNnWWlLVjMyYmJ1elNXMnNfSGNiUTVHSmZXeWI0akNhTUROUXNMbzN2cEF5cWE3Q2FwdjlJMzV1SzRnQnZBbTZSdEppdWpfTy1sUzdMdmNVaQ?oc=5",
     "video_id": null
   }
 ]
