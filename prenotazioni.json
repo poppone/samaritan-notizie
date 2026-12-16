@@ -1,18 +1,18 @@
 [
   {
-    "timestamp": 1797366480,
+    "timestamp": 1797397026,
     "data": "2026-12-16",
-    "titolo": "Ferrari: Hamilton non è stato responsabile dell’addio",
+    "titolo": "MotoGP 2027. Raúl con Acosta: attenti a quei due!",
     "lingua": "it",
-    "slot": "12:00",
-    "uscita": 1797418800,
+    "slot": "18:00",
+    "uscita": 1797440400,
     "formato": "short",
-    "estratto_script": "Ferrari ha chiuso la stagione con la dimissione di Frédéric Vasseur. Lo riporta Motorsport",
-    "stile": "VIRAL_HOOK_NEWS",
-    "gioco": "Ferrari",
-    "query_video": "ferrari team principal",
-    "fonte": "F1 | Ferrari: quanto ha pesato Hamilton sull’addio di Vasseur? (Motorsport.com)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcm1BWVpNQXZKTGNIdjNkZlpvVnItTTUxZzJhS2IyYlN4V1pfT2piRGJ0YXNFWFRLTjdwVG1wbFpWVWRBM1l1M1lKZmNVSXFla01aQk83NVBBVjY5VVJHRkhnZHdXckFCQ0FSLXNRSlY4MWFYWEZsS3FjeFpMbmxKYXZQSTFqLUQwMmdwNGY3LUpLOEMzcUNkWnRWRWxyX3EzQkk4?oc=5",
+    "estratto_script": "Raúl Fernández è passato alla Ducati per la stagione 2027. Secondo Moto.it, la squadra ros",
+    "stile": "MYTH_BUSTING_VIRAL",
+    "gioco": "MotoGP",
+    "query_video": "motorcycle racing",
+    "fonte": "MotoGP 2027. Raul con Acosta: attenti a quei due! (Moto.it)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNDlHVW05TUNMN05ELXdPSnVMZmVPakNjMl9Od2VRblFLcUxLYi1UejNTVm9MWlFlY2c5WFZ0TTBOVjM1Q0VXaHpQbDN6WEtNTVE4bkJpN0h5RHh5dnJIQ25uX05TendJdXlSaDdqX2h2OG1iU0lLSkJpMzN6dlkxbGtn?oc=5",
     "video_id": null
   }
 ]
