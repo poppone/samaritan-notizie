@@ -1307,11 +1307,11 @@
   "sorgenti": [
     {
       "sorgente": "SHORTS",
-      "views": 122292
+      "views": 122279
     },
     {
       "sorgente": "YT_SEARCH",
-      "views": 7129
+      "views": 7134
     },
     {
       "sorgente": "YT_OTHER_PAGE",
@@ -1342,12 +1342,12 @@
       "views": 11
     },
     {
-      "sorgente": "NO_LINK_OTHER",
-      "views": 9
-    },
-    {
       "sorgente": "PLAYLIST",
       "views": 8
+    },
+    {
+      "sorgente": "NO_LINK_OTHER",
+      "views": 7
     }
   ]
 }
