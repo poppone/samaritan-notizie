@@ -12,7 +12,7 @@
   "materiale": "stock",
   "ricerche": {
     "it": [
-      "\"GP\" AND (gara OR qualifiche OR sprint OR podio OR vittoria) when:1d",
+      "\"GP\" AND (F1 OR \"Formula 1\" OR MotoGP OR Superbike OR pilota OR pole) AND (gara OR qualifiche OR sprint OR podio OR vittoria) when:1d",
       "\"record di velocità\" OR \"record mondiale\" OR \"km/h\" OR hypercar OR supercar when:2d",
       "\"nuova auto\" OR \"nuove auto\" OR \"anteprima mondiale\" OR debutta when:2d",
       "\"auto elettriche\" OR \"auto elettrica\" OR \"auto ibride\" OR colonnine when:2d",
@@ -231,7 +231,14 @@
       "pagelle",
       "fiorentina",
       "juventus",
-      "violanews"
+      "violanews",
+      "ciclismo",
+      "ciclista",
+      "ciclisti",
+      "bike and fun",
+      "granfondo",
+      "gran fondo",
+      "mtb"
     ]
   }
 }
