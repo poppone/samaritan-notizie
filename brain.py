@@ -431,7 +431,12 @@ MEMORIA_PAROLE_TITOLI = 10
 # visualizzazioni mediane e 55% guardato, 25-30 s 1001 e 48%, oltre peggio.
 # Davide: "le strategie per diventare virali cercatele da soli": Short piu'
 # corti, hook nei primi 2 secondi, niente intro.
-MIN_PAROLE_SCRIPT = 38
+# 21 e 22/12/2026: l'uscita delle 12:00 e' saltata due mattine di fila, e
+# oggi due dei sei tentativi erano script di 35 e 30 parole scartati perche'
+# corti. Uno Short da 13-14 secondi rende piu' di un buco (sotto i 25 s le
+# visualizzazioni mediane sono le migliori) e la riserva di ieri lo ha
+# recuperato solo dopo mezzanotte.
+MIN_PAROLE_SCRIPT = 33
 # Minimo per la curiosita' di riserva: il fatto e' verificato e breve, e il
 # 19/11/2026 la seconda riserva e' saltata con script di 29 e 43 parole
 # scartati perche' corti, e quelli piu' lunghi scartati perche' allungavano
