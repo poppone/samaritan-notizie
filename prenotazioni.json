@@ -1,18 +1,18 @@
 [
   {
-    "timestamp": 1797895131,
-    "data": "2026-12-21",
-    "titolo": "Socar: prima stazione a Roma inizia la nuova",
+    "timestamp": 1797969919,
+    "data": "2026-12-22",
+    "titolo": "Formula 1: Lando Norris cade dalle nuvole sulle Sprint Race",
     "lingua": "it",
     "slot": "12:00",
-    "uscita": 1797850800,
+    "uscita": 1797937200,
     "formato": "short",
-    "estratto_script": "Socar ha aperto la prima stazione di servizio a Roma oggi. La società ha annunciato l’arri",
+    "estratto_script": "Lando Norris cade dalle nuvole sulle Sprint Race. Il nuovo calendario F1 è stato rivelato.",
     "stile": "VIRAL_HOOK_NEWS",
-    "gioco": "Socar",
-    "query_video": "fuel station",
-    "fonte": "Socar debutta in Italia, a Roma le prime tre stazioni di servizio carburanti (Il Sole 24 ORE)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaWwzZDBNSHItcWdDSnFCWDNZR05rQi12TGpMT19NRzFjY0YzdG4wOEVxYjBBMFdGaXBrekVMa2MxX053RzRacGUzZmZmV1hZcE8xR0k5OVZOSk5QWHBUdjRhQzR0dk5ubkJiRjVka2NRcmloaGZuMjVaQTFvZ1Q5WWh2cnZrWVZUTUdpbHc0YmZ2bW9oWVBZLXM4WU0xRlkyZnVxbFdjNkdLSnFKd25wSGhJZHZOZ3haZER2WDZn?oc=5",
+    "gioco": "Formula 1",
+    "query_video": "racing car sprint",
+    "fonte": "Lando Norris cade dalle nuvole sulle Sprint Race e sul nuovo calendario di Formula 1: momento imbarazzante (Fanpage)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbTBJZWpuaXFFSUU0MG1QZlY0elNPcW9qTnptbGxCNXRpYk9UQUxjY2JQR0xVNTFvcDVYcThsdzRkdlZfZVVudy1FekFmUXZyTUpyZkVUb3MxRlY0UDVReDRERWlSTGZlQ3Jhdi15V1VLVnVkaXVKRG1DVWZaNndIeU5GSVluUjU0MEM2M1R5b19vM2Q5VWhaUzRxd1RfSUg1TEVpNlpLSnVOQm5iSzZNVVFaWGZfekk2ZmhINndYSzN1N2pUUHNfQ09FRUdiZ055ZlA1MXUzNmhLUQ?oc=5",
     "video_id": null
   }
 ]
