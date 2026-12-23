@@ -118,11 +118,32 @@ def e_riformulazione(dettaglio, titolo, sommario=""):
     return coperte / len(parole) >= 0.6
 
 
+# Il fact-checker a volte segnala come "inventata" la sola frase che cita la
+# testata ("Lo riportano Moto.it.", 23/12/2026; "Lo riporta la testata
+# Stellantis News.", 21/12/2026), anche se le istruzioni dicono di non farlo:
+# l'uscita delle 12:00 e' saltata tre mattine di fila. Una frase che dice solo
+# chi ha dato la notizia non aggiunge fatti.
+_RE_SOLO_TESTATA = re.compile(
+    r"^(?:(?:lo|la|l'|l’|ne)\s*)?"
+    r"(?:riporta(?:no)?|scrive|scrivono|ha scritto|hanno scritto|"
+    r"riferisce|riferiscono|racconta(?:no)?)\s+"
+    r"(?:la testata\s+|il sito\s+|il portale\s+)?"
+    r"[\w.\-' ]{1,40}[.!]?$",
+    re.IGNORECASE,
+)
+
+
+def e_solo_testata(dettaglio):
+    """Vero se il dettaglio dice soltanto quale testata ha dato la notizia."""
+    return bool(_RE_SOLO_TESTATA.match((dettaglio or "").strip()))
+
+
 def senza_riformulazioni(dettagli, titolo, sommario=""):
     """I dettagli segnalati dal fact-checker che sono davvero nuovi."""
     tenuti, scartati = [], []
     for d in dettagli:
-        (scartati if e_riformulazione(d, titolo, sommario) else tenuti).append(d)
+        (scartati if e_riformulazione(d, titolo, sommario) or e_solo_testata(d)
+         else tenuti).append(d)
     if scartati:
         print("[Samaritan Brain] Verifica dei fatti: ignoro "
               f"{len(scartati)} riformulazion{'e' if len(scartati) == 1 else 'i'} "
