@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-22",
+  "aggiornato": "2026-12-23",
   "video": {
     "4Fu-UaJTvbg": {
       "views": 3185,
@@ -369,14 +369,6 @@
       "comments": 1,
       "subscribersGained": 1
     },
-    "YGmlydViaeQ": {
-      "views": 1041,
-      "averageViewPercentage": 115.35,
-      "averageViewDuration": 29,
-      "likes": 5,
-      "comments": 0,
-      "subscribersGained": 1
-    },
     "rgicqS659ok": {
       "views": 1041,
       "averageViewPercentage": 44.68,
@@ -384,6 +376,14 @@
       "likes": 6,
       "comments": 0,
       "subscribersGained": 0
+    },
+    "YGmlydViaeQ": {
+      "views": 1040,
+      "averageViewPercentage": 115.35,
+      "averageViewDuration": 29,
+      "likes": 5,
+      "comments": 0,
+      "subscribersGained": 1
     },
     "qngp_I9k2J4": {
       "views": 1040,
@@ -545,14 +545,6 @@
       "comments": 0,
       "subscribersGained": 1
     },
-    "ypFE88MYx6o": {
-      "views": 1011,
-      "averageViewPercentage": 59.650000000000006,
-      "averageViewDuration": 11,
-      "likes": 6,
-      "comments": 0,
-      "subscribersGained": 1
-    },
     "2wa49EBEs7I": {
       "views": 1010,
       "averageViewPercentage": 49.57,
@@ -568,6 +560,14 @@
       "likes": 5,
       "comments": 0,
       "subscribersGained": 0
+    },
+    "ypFE88MYx6o": {
+      "views": 1009,
+      "averageViewPercentage": 59.650000000000006,
+      "averageViewDuration": 11,
+      "likes": 6,
+      "comments": 0,
+      "subscribersGained": 1
     },
     "Xp55KGmt3kM": {
       "views": 1008,
@@ -1001,19 +1001,19 @@
       "comments": 0,
       "subscribersGained": 1
     },
-    "7LUGSKHEy8o": {
-      "views": 457,
-      "averageViewPercentage": 41.01,
-      "averageViewDuration": 8,
-      "likes": 2,
-      "comments": 0,
-      "subscribersGained": 0
-    },
     "dVFsufxRRgU": {
       "views": 457,
       "averageViewPercentage": 50.85999999999999,
       "averageViewDuration": 12,
       "likes": 3,
+      "comments": 0,
+      "subscribersGained": 0
+    },
+    "7LUGSKHEy8o": {
+      "views": 456,
+      "averageViewPercentage": 41.01,
+      "averageViewDuration": 8,
+      "likes": 2,
       "comments": 0,
       "subscribersGained": 0
     },
@@ -1379,15 +1379,15 @@
   "sorgenti": [
     {
       "sorgente": "SHORTS",
-      "views": 129756
+      "views": 129747
     },
     {
       "sorgente": "YT_SEARCH",
-      "views": 7294
+      "views": 7296
     },
     {
       "sorgente": "YT_OTHER_PAGE",
-      "views": 402
+      "views": 403
     },
     {
       "sorgente": "YT_CHANNEL",
