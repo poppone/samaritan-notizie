@@ -1,34 +1,18 @@
 [
   {
-    "timestamp": 1798088208,
-    "data": "2026-12-24",
-    "titolo": "McLaren: hypercar da ex boss F1 in vendita",
+    "timestamp": 1798174580,
+    "data": "2026-12-25",
+    "titolo": "MotoGP: la rimonta di Márquez e tutti gli highlights 2026",
     "lingua": "it",
     "slot": "12:00",
-    "uscita": 1798110000,
+    "uscita": 1798196400,
     "formato": "short",
-    "estratto_script": "McLaren Speedtail in vendita, ex hypercar F1. Lo riporta HDmotori. L’auto appartiene a un ",
+    "estratto_script": "Marquez rimonta in sprint e poi ritira. Lo riporta Sky Sport. Sprint: primo Acosta, second",
     "stile": "VIRAL_HOOK_NEWS",
-    "gioco": "McLaren",
-    "query_video": "luxury sports car showroom",
-    "fonte": "In vendita un raro esemplare di McLaren, l’hypercar è appartenuta al boss della F1 (HDmotori)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HQ3NKaGZYeDFyRVEwd204Skt6SVBQYTJDOEhDYnktaThyV08wZnU3U1YxellEYzJOR2ZnZk9LQThvTzZXY2dPR0JkWG80LU5IUzlPUGdaZ0JFSm5JbDdxTGZpRmJyNjJpMGxEcHRFYlFkVVhqWVE?oc=5",
-    "video_id": null
-  },
-  {
-    "timestamp": 1798088504,
-    "data": "2026-12-24",
-    "titolo": "Formula 1: crescita promettente nella stagione Audi",
-    "lingua": "it",
-    "slot": "18:00",
-    "uscita": 1798131600,
-    "formato": "short",
-    "estratto_script": "Crescita promettente nella Formula 1: la stagione Audi segna nuovi progressi, i lavori a M",
-    "stile": "MYTH_BUSTING_VIRAL",
-    "gioco": "Formula 1",
-    "query_video": "Formula 1 race footage",
-    "fonte": "Formula 1, il punto di mercoledì 23 dicembre 2026: crescite promettenti (Formula1.it)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWWNyQ1VxQTRYN3lrNEIwRDlRNVBqMnhCWXhCcmplMm8ySEFGa0N2d1FHNHRHZ3dET2R1Q3E2ZjNrYjYwZFNQWHVuSEFiN0xOV29yUHV3dFUxR2JNTl9zekJpOWZFdXVDQkRHRmhhYTc0dHRaek0xVy1PdUtGdkc4b2paUWpTaF9QMDVPM1dUX24wOWF6T3RXVU9keDB3UldBRHQxR3NVaDBrMUE?oc=5",
+    "gioco": "MotoGP",
+    "query_video": "motorcycle racing track",
+    "fonte": "MotoGP, la rimonta di Marquez e tutti gli HIGHLIGHTS del 2026 (Sky Sport)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RVmk1RkxCcm9mSWZMNGFiQzliZ2NFd1JRdldfbmZOUHBXU0pkaDU3VUxPOV9kYm9VMkRDQjh1Uk05THlhLW4ydVRmZEViRHNTRXhCcDRCVU5ONWNlNDJmYl95bTNiLU9HYTI4d3JIYmw1emlzYlBB?oc=5",
     "video_id": null
   }
 ]
