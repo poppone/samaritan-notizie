@@ -1,18 +1,18 @@
 [
   {
-    "timestamp": 1798433780,
+    "timestamp": 1798500906,
     "data": "2026-12-28",
-    "titolo": "Formula 1: power unit 58‑42 e GP 290 km",
+    "titolo": "Turbo: come funziona il turbocompressore",
     "lingua": "it",
-    "slot": "12:00",
-    "uscita": 1798455600,
+    "slot": "18:00",
+    "uscita": 1798477200,
     "formato": "short",
-    "estratto_script": "Power unit 2027 passa a 58‑42 secondo la FIA. I testi fissano il flusso a 3.150 MJ/h. La M",
-    "stile": "MYTH_BUSTING_VIRAL",
-    "gioco": "Formula 1",
-    "query_video": "formula one race",
-    "fonte": "Formula 1 2027 tra power unit 58-42 e Gran Premi a 290 km (Sbircia la Notizia Magazine)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTVUtN1ZiR3E0TFQ3LU1DZnVNMnVvWi03ZkpZSWtxYjdtWWl6d280OXBRWVUxWk9IYkFVRzNjUHdXcDZvaUpoc0RIeTFLWVdOSmZtSDlpV2c2OHphLVdNVDZ2MXpzd3JYX3M1YmllWmtFR3VFaXpJYllxUXoxdGFDQXBGbUJmMHA2ZXRoNHJ6cnZpdy1Sd2VUal9mY09BWF9VMVZaYVdSMDlaWGxHalBfWg?oc=5",
+    "estratto_script": "Il turbo usa i gas di scarico per generare più potenza. I gas fanno girare una turbina. La",
+    "stile": "VIRAL_HOOK_NEWS",
+    "gioco": "Turbo",
+    "query_video": "exhaust turbine",
+    "fonte": "Il turbo usa i gas di scarico per dare piu' potenza (Wikipedia)",
+    "fonte_url": "https://it.wikipedia.org/wiki/Turbocompressore",
     "video_id": null
   }
 ]
