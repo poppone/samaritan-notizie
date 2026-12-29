@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-28",
+  "aggiornato": "2026-12-29",
   "video": {
     "4Fu-UaJTvbg": {
       "views": 3185,
@@ -762,7 +762,7 @@
       "subscribersGained": 2
     },
     "NcToCZ3jstk": {
-      "views": 995,
+      "views": 996,
       "averageViewPercentage": 44.16,
       "averageViewDuration": 9,
       "likes": 3,
@@ -784,14 +784,6 @@
       "likes": 6,
       "comments": 0,
       "subscribersGained": 2
-    },
-    "TfWSWafPO2w": {
-      "views": 992,
-      "averageViewPercentage": 45.09,
-      "averageViewDuration": 9,
-      "likes": 4,
-      "comments": 0,
-      "subscribersGained": 0
     },
     "4KqYF7OSD64": {
       "views": 991,
@@ -824,6 +816,14 @@
       "likes": 11,
       "comments": 0,
       "subscribersGained": 1
+    },
+    "TfWSWafPO2w": {
+      "views": 989,
+      "averageViewPercentage": 45.02,
+      "averageViewDuration": 9,
+      "likes": 4,
+      "comments": 0,
+      "subscribersGained": 0
     },
     "A-5woI6TTF8": {
       "views": 987,
@@ -1397,7 +1397,7 @@
     },
     {
       "termine": "motogp oggi",
-      "views": 96
+      "views": 98
     },
     {
       "termine": "stellantis",
@@ -1483,11 +1483,11 @@
   "sorgenti": [
     {
       "sorgente": "SHORTS",
-      "views": 139523
+      "views": 139511
     },
     {
       "sorgente": "YT_SEARCH",
-      "views": 7554
+      "views": 7557
     },
     {
       "sorgente": "YT_OTHER_PAGE",
