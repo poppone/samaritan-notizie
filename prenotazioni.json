@@ -1,18 +1,18 @@
 [
   {
-    "timestamp": 1798779372,
+    "timestamp": 1798837386,
     "data": "2027-01-01",
-    "titolo": "MotoGP: piloti, team, orari TV e record",
+    "titolo": "McLaren: tornare alla vittoria è una necessità",
     "lingua": "it",
-    "slot": "12:00",
-    "uscita": 1798801200,
+    "slot": "18:00",
+    "uscita": 1798822800,
     "formato": "short",
-    "estratto_script": "MotoGP 2027: piloti, team, orari TV. Lo riporta FormulaPassion. La guida mondiale elenca t",
+    "estratto_script": "McLaren deve tornare a vincere in F1 2027. La squadra ha l’obiettivo di recuperare la comp",
     "stile": "VIRAL_HOOK_NEWS",
-    "gioco": "MotoGP",
-    "query_video": "motorcycle racing track",
-    "fonte": "Guida Mondiale MotoGP 2027: tutti i piloti, i team, gli orari tv e i record (FormulaPassion)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcWJmOFBGNXZqMzlXLUNxS3lOZXg5Q21HcUd2eGFtSTlXUzlTUXlWWlg5ajNRTk5pS3lFcHlCT0tFUEtNODY2cXZFUTRaNGdTbjUxeVBSMjhOblVTTVdKWWxBZTk0ZUdiZWVwVjNPUUR0LXBVVjhOdTBIVXhXYjd4RHZaZU9Rb0ZVNzk2NGhJVDE5cUVIVzhrbE9iVjRRWEpjSFp2SzNYOGtUeUwxeFlHdUV6eUNqZHc?oc=5",
+    "gioco": "McLaren",
+    "query_video": "formula one car",
+    "fonte": "F1 2027, McLaren: tornare alla vittoria è una necessità (Formulacritica)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUzROSEx1ZjNKcHFwdEZJWFhjbHJlQmcwcng2YWFNOHNYdFVtSFBZYllka2VRTVlobWJWbkpuQ0Y4blo1X1dhYmUzYXJEVkk0Rm1RX3hESmhwUkFxWEpiMDhLd3Z5NTRyN1VpOEt1NU11V05LWE1GMklmUzAxemFSZzVxYlpKbTdMb1NRdFljalpsNWVocFRzMTZQQ055UFE?oc=5",
     "video_id": null
   }
 ]
